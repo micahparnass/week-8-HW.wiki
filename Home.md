@@ -4,7 +4,8 @@ This week, I made a clickable prototype for the web version of a book I'm workin
 
 <img width="500" height="auto" alt="Screenshot 2026-11-03 at 4 56 14 PM" src="https://github.com/user-attachments/assets/d55389ea-fdc3-4637-8536-9ee28adb7811" />
 
-All files can be found in the repository for my midterm project, because this exercise was an expansion of that site, but I also linked to their VS Code below. 
-https://vscode.dev/github/micahparnass/midterm-website/blob/main/selects.html
-https://vscode.dev/github/micahparnass/midterm-website/blob/main/selects.js
-https://vscode.dev/github/micahparnass/midterm-website/blob/main/selects.css
+All files can be found in the repository for my midterm project, because this exercise was an expansion of that site, but I also attached them below
+
+[selects.css](https://github.com/user-attachments/files/34341681/selects.css)
+[selects.html](https://github.com/user-attachments/files/34341685/selects.html)
+[selects.js](https://github.com/user-attachments/files/34341686/selects.js)
